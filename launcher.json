@@ -1,0 +1,11 @@
+{
+  "serverIp": "62.168.180.105",
+  "serverPort": "22005",
+  "serverName": "Equity-RP | Georgian Roleplay",
+  "discordUrl": "https://discord.gg/BwxwZYerDh",
+  "websiteUrl": "",
+  "configUrl": "https://raw.githubusercontent.com/torika2/equity-installer/main/launcher.json",
+  "news": [
+    { "date": "2026-12-22", "ka": "გამოვიდა Equity Launcher: ერთი დაჭერა და RAGE გაიხსნება Equity-ზე.", "en": "Equity Launcher is out: one click and RAGE opens on Equity." }
+  ]
+}

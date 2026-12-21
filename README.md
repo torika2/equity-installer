@@ -4,7 +4,7 @@
 
 ## ქართული
 
-Equity-RP-ის ლაუნჩერი. დააჭირე „თამაშს“ და RAGE:MP გაიხსნება, Equity-RP ფავორიტებში პირველი იქნება. ერთხელ დააჭირე და შეხვალ.
+Equity-RP-ის ლაუნჩერი. დააჭირე „თამაშს“, დაეთანხმე ადმინის ფანჯარას და თამაში თავად შევა Equity-RP-ზე. RAGE:MP-ის ფანჯარა წამით გამოჩნდება და თავად დაიმალება.
 
 **საჭიროა:**
 1. ლეგალური GTA V (Steam, Epic Games ან Rockstar Games Launcher).
@@ -15,7 +15,7 @@ Equity-RP-ის ლაუნჩერი. დააჭირე „თამა
 
 ## English
 
-The Equity-RP launcher. Press **Play** and RAGE:MP opens with Equity-RP first in Favourites. Click it once and you are in.
+The Equity-RP launcher. Press **Play**, allow the admin prompt, and the game joins Equity-RP by itself. RAGE:MP's window shows for a moment and then gets out of the way.
 
 **You need:**
 1. GTA V bought on Steam, Epic Games or the Rockstar Games Launcher.

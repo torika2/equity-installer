@@ -13,6 +13,8 @@ Equity-RP-ის ლაუნჩერი. დააჭირე „თამა
 
 **დაყენება:** ჩამოტვირთე `EquitySetup.exe` და გაუშვი. თუ Windows დაწერს „Windows protected your PC“, დააჭირე **More info → Run anyway**. ანტივირუსის გამორთვა არ არის საჭირო.
 
+**განახლება:** 1.2-დან ლაუნჩერი ახალ ვერსიას თავად გთავაზობს. X ფანჯარას მალავს (ტრეიში რჩება); სრულად გასასვლელად: ტრეის ხატულა → მარჯვენა კლიკი → გასვლა.
+
 ## English
 
 The Equity-RP launcher. Press **Play**, allow the admin prompt, and the game joins Equity-RP by itself. RAGE:MP's window shows for a moment and then gets out of the way.
@@ -24,9 +26,11 @@ The Equity-RP launcher. Press **Play**, allow the admin prompt, and the game joi
 
 **Install:** download `EquitySetup.exe` and run it. If Windows says "Windows protected your PC", click **More info → Run anyway**. You never need to turn off your antivirus.
 
+**Updates:** from 1.2 on, the launcher offers new versions by itself. X hides the window to the tray; to quit, right-click the tray icon → Exit.
+
 ---
 
 The installer contains only the Equity launcher. It does not include GTA V or RAGE:MP files and does not change them.
 Equity-RP is not affiliated with Rockstar Games, Take-Two Interactive or RAGE Multiplayer.
 
-`launcher.json` in this repository holds the live launcher settings (server address, links, news).
+`launcher.json` in this repository holds the live launcher settings (server list, links, news, latest version and the installer's SHA-256).

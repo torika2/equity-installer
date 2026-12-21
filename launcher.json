@@ -8,10 +8,10 @@
   "discordImage": "",
   "launcherUrl": "https://github.com/torika2/equity-installer",
   "configUrl": "https://raw.githubusercontent.com/torika2/equity-installer/main/launcher.json",
-  "latestVersion": "1.2.0",
+  "latestVersion": "1.2.1",
   "minVersion": "",
-  "setupUrl": "https://github.com/torika2/equity-installer/raw/main/EquitySetup.exe",
-  "setupSha256": "d387859930ecfdcfdc4bcc2e27256e4bce5338894ce31a9395b3c4815e66d5e7",
+  "setupUrl": "https://github.com/torika2/equity-installer/raw/main/EquitySetup-1.2.1.exe",
+  "setupSha256": "725cf5c535eadb8a65c83e942bf1ef7e2ec1329e082ea8ed47e3fafcc771c2d1",
   "news": [
     {
       "date": "2026-12-22",

@@ -8,11 +8,16 @@
   "discordImage": "",
   "launcherUrl": "https://github.com/torika2/equity-installer",
   "configUrl": "https://raw.githubusercontent.com/torika2/equity-installer/main/launcher.json",
-  "latestVersion": "1.2.1",
+  "latestVersion": "1.2.2",
   "minVersion": "",
-  "setupUrl": "https://github.com/torika2/equity-installer/raw/main/EquitySetup-1.2.1.exe",
-  "setupSha256": "725cf5c535eadb8a65c83e942bf1ef7e2ec1329e082ea8ed47e3fafcc771c2d1",
+  "setupUrl": "https://github.com/torika2/equity-installer/raw/main/EquitySetup-1.2.2.exe",
+  "setupSha256": "6892dab8fcb7aa88c6d91e6ae45b589da82962195d417060b32db0d652272f23",
   "news": [
+    {
+      "date": "2026-12-22",
+      "ka": "ლაუნჩერი 1.2.2: მცირე გამოსწორებები. „განახლებას“ დააჭირე და თავად განახლდება.",
+      "en": "Launcher 1.2.2: small fixes. Press Update and it updates itself."
+    },
     {
       "date": "2026-12-22",
       "ka": "ლაუნჩერი 1.2: ახალი დიზაინი, სერვერის არჩევა, ტრეი და თავისით განახლება. ძველი გაქვს? ჩამოტვირთე ერთხელ Discord-იდან, მერე თავად განახლდება.",
